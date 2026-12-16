@@ -4,42 +4,24 @@
 
 .. |title| replace:: diffpy.utils documentation
 
-diffpy.utils - General utilities for analyzing diffraction data
+``diffpy.utils`` - Shared utilities for diffpy packages.
 
 | Software version |release|
 | Last updated |today|.
 
-The diffpy.utils package provides a number of functions and classes designed to help
-researchers analyze their diffraction data.  It also includes some functionality for
-carrying out PDF analysis.  Examples are parsers for reading common format diffraction
-data files, ``DiffractionObjects`` that allow you to do algebra on diffraction patterns,
-tools for better capture and propagation of metadata,
-diffraction-friendly interpolation routines, as well as some other tools used across
-diffpy libraries.
+===============
+Getting started
+===============
 
-Click :ref:`here<Utilities>` for a full list of utilities offered by diffpy.utils.
+Welcome to the ``diffpy.utils`` documentation!
 
-========
-Examples
-========
-Illustrations of when and how one would use various diffpy.utils functions.
-
-* :ref:`Manipulate and do algebra on diffraction data<Diffraction Objects Example>`
-* :ref:`File Data Extraction<Parsers Example>`
-* :ref:`Resampling and Data Reconstruction<Resample Example>`
-* :ref:`Load and Manage User and Package Information<Tools Example>`
+To get started, please visit the :ref:`Getting started <getting-started>` page.
 
 =======
 Authors
 =======
 
-``diffpy.utils`` is developed by members of the Billinge Group at
-Columbia University and at Brookhaven National Laboratory including
-Pavol Juhás, Christopher L. Farrow, Simon J. L. Billinge, Andrew Yang,
-with contributions from many Billinge Group members and
-members of the diffpy community.
-
-For a detailed list of contributors see
+``diffpy.utils`` is developed by Timur Davis, Chris Farrow, Pavol Juhas, and contributors to the project. This project is maintained by Simon Billinge. For a detailed list of contributors see
 https://github.com/diffpy/diffpy.utils/graphs/contributors.
 
 ============
@@ -49,25 +31,22 @@ Installation
 See the `README <https://github.com/diffpy/diffpy.utils#installation>`_
 file included with the distribution.
 
-========
-Citation
-========
+================
+Acknowledgements
+================
 
-If you use this program for a scientific research that leads to publication, we ask that you acknowledge use of the program by citing the following paper in your publication:
-
-    P. Juhás, C. L. Farrow, X. Yang, K. R. Knox and S. J. L. Billinge, Complex modeling: a strategy and software program for combining multiple information sources to solve ill posed structure and nanostructure inverse problems, Acta Crystallogr. A 71, 562-568 (2015).
+``diffpy.utils`` is built and maintained with `scikit-package <https://scikit-package.github.io/scikit-package/>`_.
 
 =================
 Table of contents
 =================
 .. toctree::
-   :titlesonly:
+   :maxdepth: 2
 
-   license
-   release
-   Utilities <utilities/utilities>
-   Examples <examples/examples>
+   getting-started
    Package API <api/diffpy.utils>
+   release
+   license
 
 =======
 Indices
