@@ -1,7 +1,9 @@
 :tocdepth: -1
 
-diffpy.utils package
-====================
+|title|
+=======
+
+.. |title| replace:: diffpy.utils package
 
 .. automodule:: diffpy.utils
     :members:
@@ -12,66 +14,17 @@ Subpackages
 -----------
 
 .. toctree::
-    :titlesonly:
-
-    diffpy.utils.parsers
-    diffpy.utils.wx
+   diffpy.utils.example_package
 
 Submodules
 ----------
 
-diffpy.utils.utils_app module
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+|module|
+--------
 
-.. automodule:: diffpy.utils.utils_app
-    :members:
-    :undoc-members:
-    :show-inheritance:
+.. |module| replace:: diffpy.utils.example_submodule module
 
-diffpy.utils.transforms module
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. automodule:: diffpy.utils.transforms
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-diffpy.utils.validators module
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. automodule:: diffpy.utils.validators
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-diffpy.utils.tools module
-^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. automodule:: diffpy.utils.tools
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-diffpy.utils._deprecator module
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. automodule:: diffpy.utils._deprecator
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-diffpy.utils.diffraction_objects module
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. automodule:: diffpy.utils.diffraction_objects
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-diffpy.utils.resampler module
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. automodule:: diffpy.utils.resampler
+.. automodule:: diffpy.utils.example_submodule
     :members:
     :undoc-members:
     :show-inheritance:
